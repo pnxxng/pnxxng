@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Enhancer",
+  "description": "Upload an image and use AI to enhance it based on your text prompts. Improve lighting, change styles, or make creative edits instantly.",
+  "requestFramePermissions": []
+}
